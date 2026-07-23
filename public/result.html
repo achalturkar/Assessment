@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Assessment Submitted | Brainhunt Ventures</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">Brainhunt <span>Ventures</span></div>
+    <button class="logout" id="logoutBtn">Log out</button>
+  </div>
+
+  <div class="wrap narrow">
+    <div class="card">
+      <h1>Thank you</h1>
+      <p class="sub">
+        Your managerial assessment has been submitted successfully. Our recruitment team will review
+        your responses as part of your application. You do not need to take any further action.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      localStorage.removeItem("cw_user_token");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>

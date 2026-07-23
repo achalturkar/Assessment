@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Dashboard | Brainhunt Ventures</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">Brainhunt <span>Ventures</span> — Admin</div>
+    <button class="logout" id="logoutBtn">Log out</button>
+  </div>
+
+  <div class="wrap">
+    <div class="tabs">
+      <button class="active" data-tab="users">Candidates</button>
+      <button data-tab="results">Results</button>
+    </div>
+
+    <!-- USERS TAB -->
+    <div id="tab-users">
+      <div class="card" style="margin-bottom:22px;">
+        <h2>Add a Candidate</h2>
+        <form id="createUserForm">
+          <label for="uName">Full Name</label>
+          <input type="text" id="uName" required />
+
+          <label for="uEmail">Email</label>
+          <input type="email" id="uEmail" required />
+
+          <label for="uPassword">Temporary Password</label>
+          <input type="text" id="uPassword" required />
+          <div class="hint">Share this with the candidate securely — they'll use it to log in and take the assessment.</div>
+
+          <button class="btn" type="submit">Create Candidate</button>
+          <div class="error" id="createErr"></div>
+          <div class="success" id="createOk"></div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>All Candidates</h2>
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Email</th><th>Added</th><th>Test Status</th><th></th></tr>
+          </thead>
+          <tbody id="usersBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- RESULTS TAB -->
+    <div id="tab-results" style="display:none;">
+      <div class="card">
+        <h2>Assessment Results</h2>
+        <table>
+          <thead>
+            <tr><th>Candidate</th><th>Overall Score</th><th>Outcome</th><th>Submitted</th><th></th></tr>
+          </thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalRoot"></div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

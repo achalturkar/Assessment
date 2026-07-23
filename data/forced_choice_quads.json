@@ -1,0 +1,377 @@
+[
+  {
+    "id": "fc01",
+    "items": [
+      {
+        "id": "q1",
+        "category": "Leadership & Influence",
+        "text": "I find it easy to motivate others to achieve a shared goal."
+      },
+      {
+        "id": "q13",
+        "category": "Delegation & Team Empowerment",
+        "text": "I trust my team members to complete tasks without my constant supervision."
+      },
+      {
+        "id": "q25",
+        "category": "Emotional Intelligence & Empathy",
+        "text": "I can easily tell when a colleague is feeling stressed or overwhelmed just by their demeanor."
+      },
+      {
+        "id": "q37",
+        "category": "Conflict Resolution",
+        "text": "I address interpersonal conflicts on my team immediately rather than hoping they resolve themselves."
+      }
+    ]
+  },
+  {
+    "id": "fc02",
+    "items": [
+      {
+        "id": "q49",
+        "category": "Decision Making & Problem Solving",
+        "text": "I confidently make decisions even when I do not have 100% of the desired information."
+      },
+      {
+        "id": "q61",
+        "category": "Adaptability & Change Management",
+        "text": "I embrace organizational change as an opportunity for improvement and innovation."
+      },
+      {
+        "id": "q73",
+        "category": "Communication & Feedback",
+        "text": "I provide constructive, actionable feedback promptly and in private."
+      },
+      {
+        "id": "q85",
+        "category": "Strategic Thinking & Vision",
+        "text": "I consistently align my team’s daily work with the broader strategic goals of the organization."
+      }
+    ]
+  },
+  {
+    "id": "fc03",
+    "items": [
+      {
+        "id": "q97",
+        "category": "Accountability & Integrity",
+        "text": "I admit my mistakes openly, immediately, and without making excuses."
+      },
+      {
+        "id": "q109",
+        "category": "Resilience & Stress Management",
+        "text": "I maintain a positive, professional outlook even during periods of heavy, unrelenting workload."
+      },
+      {
+        "id": "q2",
+        "category": "Leadership & Influence",
+        "text": "People naturally look to me for direction during uncertain times."
+      },
+      {
+        "id": "q15",
+        "category": "Delegation & Team Empowerment",
+        "text": "I clearly outline expectations and deadlines when assigning tasks."
+      }
+    ]
+  },
+  {
+    "id": "fc04",
+    "items": [
+      {
+        "id": "q27",
+        "category": "Emotional Intelligence & Empathy",
+        "text": "I actively listen to others without interrupting or planning my response while they speak."
+      },
+      {
+        "id": "q39",
+        "category": "Conflict Resolution",
+        "text": "I act as a neutral mediator when two team members strongly disagree."
+      },
+      {
+        "id": "q51",
+        "category": "Decision Making & Problem Solving",
+        "text": "I consult with my team before making decisions that will directly impact their daily workflow."
+      },
+      {
+        "id": "q63",
+        "category": "Adaptability & Change Management",
+        "text": "I help my team navigate organizational transitions by maintaining a positive, forward-looking attitude."
+      }
+    ]
+  },
+  {
+    "id": "fc05",
+    "items": [
+      {
+        "id": "q75",
+        "category": "Communication & Feedback",
+        "text": "I tailor my communication style to suit different audiences (e.g., executives vs. entry-level staff)."
+      },
+      {
+        "id": "q87",
+        "category": "Strategic Thinking & Vision",
+        "text": "I am able to anticipate industry trends and proactively plan how they might affect my team."
+      },
+      {
+        "id": "q99",
+        "category": "Accountability & Integrity",
+        "text": "I follow through on the commitments and promises I make to my team."
+      },
+      {
+        "id": "q111",
+        "category": "Resilience & Stress Management",
+        "text": "I know when to take a step back and recharge to avoid professional burnout."
+      }
+    ]
+  },
+  {
+    "id": "fc06",
+    "items": [
+      {
+        "id": "q4",
+        "category": "Leadership & Influence",
+        "text": "I actively celebrate the successes and milestones of my team members."
+      },
+      {
+        "id": "q17",
+        "category": "Delegation & Team Empowerment",
+        "text": "I provide my team with the resources and autonomy they need to succeed."
+      },
+      {
+        "id": "q29",
+        "category": "Emotional Intelligence & Empathy",
+        "text": "I take time to understand the personal challenges my team members might be facing."
+      },
+      {
+        "id": "q41",
+        "category": "Conflict Resolution",
+        "text": "I focus on finding mutually beneficial solutions rather than \"winning\" an argument."
+      }
+    ]
+  },
+  {
+    "id": "fc07",
+    "items": [
+      {
+        "id": "q53",
+        "category": "Decision Making & Problem Solving",
+        "text": "I systematically evaluate the pros, cons, and risks of multiple alternatives before acting."
+      },
+      {
+        "id": "q65",
+        "category": "Adaptability & Change Management",
+        "text": "I quickly and efficiently adjust my plans when external circumstances change."
+      },
+      {
+        "id": "q77",
+        "category": "Communication & Feedback",
+        "text": "I clearly articulate the long-term goals and short-term expectations for my team."
+      },
+      {
+        "id": "q89",
+        "category": "Strategic Thinking & Vision",
+        "text": "I clearly communicate an inspiring vision for the future of our department."
+      }
+    ]
+  },
+  {
+    "id": "fc08",
+    "items": [
+      {
+        "id": "q101",
+        "category": "Accountability & Integrity",
+        "text": "I hold all team members equally accountable for their performance, regardless of my personal relationships with them."
+      },
+      {
+        "id": "q113",
+        "category": "Resilience & Stress Management",
+        "text": "I bounce back quickly after a professional failure, rejection, or major disappointment."
+      },
+      {
+        "id": "q6",
+        "category": "Leadership & Influence",
+        "text": "I believe a leader should serve their team to remove roadblocks, rather than the other way around."
+      },
+      {
+        "id": "q19",
+        "category": "Delegation & Team Empowerment",
+        "text": "I encourage my team to make decisions independently within their scope of work."
+      }
+    ]
+  },
+  {
+    "id": "fc09",
+    "items": [
+      {
+        "id": "q31",
+        "category": "Emotional Intelligence & Empathy",
+        "text": "I am able to remain calm and objective when dealing with an angry or upset colleague."
+      },
+      {
+        "id": "q43",
+        "category": "Conflict Resolution",
+        "text": "I encourage open dialogue to uncover the root cause of a conflict, rather than just treating the symptoms."
+      },
+      {
+        "id": "q55",
+        "category": "Decision Making & Problem Solving",
+        "text": "I am willing to take calculated risks to achieve a significantly better outcome."
+      },
+      {
+        "id": "q67",
+        "category": "Adaptability & Change Management",
+        "text": "I actively seek out new technologies and better ways of doing things."
+      }
+    ]
+  },
+  {
+    "id": "fc10",
+    "items": [
+      {
+        "id": "q79",
+        "category": "Communication & Feedback",
+        "text": "I actively solicit feedback from my subordinates on my own performance as a manager."
+      },
+      {
+        "id": "q91",
+        "category": "Strategic Thinking & Vision",
+        "text": "I allocate budgets and resources based on strategic priorities rather than the loudest demands."
+      },
+      {
+        "id": "q103",
+        "category": "Accountability & Integrity",
+        "text": "I act ethically and professionally, even when no one is watching."
+      },
+      {
+        "id": "q115",
+        "category": "Resilience & Stress Management",
+        "text": "I help my team prioritize and delegate tasks when they are feeling overwhelmed by their workload."
+      }
+    ]
+  },
+  {
+    "id": "fc11",
+    "items": [
+      {
+        "id": "q7",
+        "category": "Leadership & Influence",
+        "text": "I adjust my leadership style based on the experience level and needs of the individual."
+      },
+      {
+        "id": "q21",
+        "category": "Delegation & Team Empowerment",
+        "text": "I am comfortable allowing my team to make mistakes as long as they learn from them."
+      },
+      {
+        "id": "q33",
+        "category": "Emotional Intelligence & Empathy",
+        "text": "I regularly ask for feedback on how my behavior and communication style affects others."
+      },
+      {
+        "id": "q45",
+        "category": "Conflict Resolution",
+        "text": "I am highly skilled at de-escalating tense and hostile situations."
+      }
+    ]
+  },
+  {
+    "id": "fc12",
+    "items": [
+      {
+        "id": "q57",
+        "category": "Decision Making & Problem Solving",
+        "text": "I take full responsibility for the outcomes of my decisions, even when they fail."
+      },
+      {
+        "id": "q69",
+        "category": "Adaptability & Change Management",
+        "text": "I communicate the \"why\" behind changes effectively, so my team understands the bigger picture."
+      },
+      {
+        "id": "q81",
+        "category": "Communication & Feedback",
+        "text": "I ensure everyone has a chance to speak and share ideas during team meetings."
+      },
+      {
+        "id": "q93",
+        "category": "Strategic Thinking & Vision",
+        "text": "I encourage my team to think about how their work impacts other departments in the company."
+      }
+    ]
+  },
+  {
+    "id": "fc13",
+    "items": [
+      {
+        "id": "q105",
+        "category": "Accountability & Integrity",
+        "text": "I address persistent underperformance directly rather than ignoring it or passing the employee to another team."
+      },
+      {
+        "id": "q117",
+        "category": "Resilience & Stress Management",
+        "text": "I focus intensely on solutions rather than panicking during a sudden business crisis."
+      },
+      {
+        "id": "q9",
+        "category": "Leadership & Influence",
+        "text": "I inspire my colleagues to push beyond their normal comfort zones."
+      },
+      {
+        "id": "q23",
+        "category": "Delegation & Team Empowerment",
+        "text": "I deliberately match tasks to the specific strengths and developmental needs of my team members."
+      }
+    ]
+  },
+  {
+    "id": "fc14",
+    "items": [
+      {
+        "id": "q35",
+        "category": "Emotional Intelligence & Empathy",
+        "text": "I can effectively regulate my own emotions when I am under extreme pressure."
+      },
+      {
+        "id": "q47",
+        "category": "Conflict Resolution",
+        "text": "I can separate my personal feelings about a person from the professional problem during a disagreement."
+      },
+      {
+        "id": "q59",
+        "category": "Decision Making & Problem Solving",
+        "text": "I look for the systemic root cause of a problem rather than just applying a quick fix."
+      },
+      {
+        "id": "q71",
+        "category": "Adaptability & Change Management",
+        "text": "I remain resilient and focused during periods of high uncertainty or restructuring."
+      }
+    ]
+  },
+  {
+    "id": "fc15",
+    "items": [
+      {
+        "id": "q83",
+        "category": "Communication & Feedback",
+        "text": "I am transparent with my team about company goals, challenges, and overall health."
+      },
+      {
+        "id": "q95",
+        "category": "Strategic Thinking & Vision",
+        "text": "I set ambitious but achievable long-term goals for my department."
+      },
+      {
+        "id": "q107",
+        "category": "Accountability & Integrity",
+        "text": "I set a strong, visible example of the work ethic and values I expect from my team."
+      },
+      {
+        "id": "q119",
+        "category": "Resilience & Stress Management",
+        "text": "I actively encourage my team to utilize their time off and maintain a healthy work-life balance."
+      }
+    ]
+  }
+]

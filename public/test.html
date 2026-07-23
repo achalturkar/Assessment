@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Assessment | Brainhunt Ventures</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">Brainhunt <span>Ventures</span></div>
+    <button class="logout" id="logoutBtn">Log out</button>
+  </div>
+
+  <div class="wrap">
+    <div id="preScreen" class="card">
+      <h1>Managerial Assessment</h1>
+      <p class="sub">
+        This assessment measures ten areas relevant to managerial readiness, using two formats:
+        <strong>ranking blocks</strong>, where you'll choose which of four statements is most and least
+        like you, and <strong>scenario questions</strong>, where you'll pick the best response to a
+        realistic workplace situation. You will have <strong id="durationText">25</strong> minutes once
+        you begin. Read each item carefully &mdash; there are no obviously "correct" answers, so take
+        your time weighing the options.
+      </p>
+      <button class="btn" id="startBtn">Start Assessment</button>
+      <div class="error" id="preErr"></div>
+    </div>
+
+    <div id="testScreen" style="display:none;">
+      <div class="timer-bar">
+        <span>Time remaining</span>
+        <span class="clock" id="clock">25:00</span>
+      </div>
+      <div class="card" id="questionsContainer"></div>
+      <button class="btn" id="submitBtn" style="margin-bottom:40px;">Submit Assessment</button>
+      <div class="error" id="testErr"></div>
+    </div>
+  </div>
+
+  <script src="js/test.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "sjq01",
+    "category": "Leadership & Influence",
+    "scenario": "Your team has lost confidence after two failed product launches. Morale is low and people are starting to disengage in meetings. What do you do first?",
+    "options": [
+      { "id": "a", "text": "Hold a candid team session to acknowledge what went wrong, then co-create a concrete plan for the next attempt.", "score": 4 },
+      { "id": "b", "text": "Give an upbeat pep talk about staying positive, without directly addressing what failed.", "score": 2 },
+      { "id": "c", "text": "Quietly take on more of the critical work yourself so the team feels less pressure.", "score": 1 },
+      { "id": "d", "text": "Bring in a senior stakeholder to reassure the team that leadership still has confidence in them.", "score": 3 }
+    ]
+  },
+  {
+    "id": "sjq02",
+    "category": "Delegation & Team Empowerment",
+    "scenario": "You're overloaded and need to hand off a high-visibility task to a capable but less experienced team member. What's the best approach?",
+    "options": [
+      { "id": "a", "text": "Assign it with clear success criteria and a deadline, then check in only at pre-agreed milestones.", "score": 4 },
+      { "id": "b", "text": "Assign it but ask for daily status updates so nothing slips through unnoticed.", "score": 2 },
+      { "id": "c", "text": "Do the highest-risk parts yourself and only delegate the low-stakes pieces.", "score": 1 },
+      { "id": "d", "text": "Assign it and let them figure out the approach entirely on their own to build independence.", "score": 3 }
+    ]
+  },
+  {
+    "id": "sjq03",
+    "category": "Emotional Intelligence & Empathy",
+    "scenario": "A normally reliable team member has been missing deadlines for two weeks. You suspect something personal is going on, but they haven't said anything. What do you do?",
+    "options": [
+      { "id": "a", "text": "Privately check in, express that you've noticed a change, and ask how you can support them without demanding details.", "score": 4 },
+      { "id": "b", "text": "Wait for them to bring it up themselves so you don't overstep.", "score": 2 },
+      { "id": "c", "text": "Reassign their most urgent tasks to others without discussing it with them first.", "score": 1 },
+      { "id": "d", "text": "Send a message reminding them of the missed deadlines and the impact on the team.", "score": 3 }
+    ]
+  },
+  {
+    "id": "sjq04",
+    "category": "Conflict Resolution",
+    "scenario": "Two senior team members strongly disagree on technical direction, and the disagreement is starting to affect the wider team. How do you handle it?",
+    "options": [
+      { "id": "a", "text": "Meet with both separately first, then bring them together to work through the disagreement toward a decision.", "score": 4 },
+      { "id": "b", "text": "Make the final call yourself quickly to shut down the disagreement.", "score": 2 },
+      { "id": "c", "text": "Let them resolve it themselves since they're both senior and experienced.", "score": 1 },
+      { "id": "d", "text": "Escalate the decision to your own manager to avoid taking sides.", "score": 3 }
+    ]
+  },
+  {
+    "id": "sjq05",
+    "category": "Decision Making & Problem Solving",
+    "scenario": "You must choose between two vendors under time pressure. One offers slightly better terms but you have incomplete data on their reliability; the other is a known, safe option. What's the best move?",
+    "options": [
+      { "id": "a", "text": "Set a short deadline to gather the missing reliability data, then decide with the best available information.", "score": 4 },
+      { "id": "b", "text": "Go with the known safe option to avoid any risk, even if it's a worse deal.", "score": 3 },
+      { "id": "c", "text": "Pick the better-terms vendor immediately since time pressure means you can't wait for more data.", "score": 2 },
+      { "id": "d", "text": "Delay the decision until you have complete certainty, even if it risks missing the deadline.", "score": 1 }
+    ]
+  },
+  {
+    "id": "sjq06",
+    "category": "Adaptability & Change Management",
+    "scenario": "Senior leadership abruptly changes your department's priorities midway through a quarter, invalidating work your team has already done. How do you respond?",
+    "options": [
+      { "id": "a", "text": "Acknowledge the frustration honestly, explain the reasoning as best you understand it, and quickly re-plan the team's work around the new priorities.", "score": 4 },
+      { "id": "b", "text": "Push back hard against leadership to try to protect the original plan.", "score": 2 },
+      { "id": "c", "text": "Implement the change without comment, assuming the team will adjust on their own.", "score": 2 },
+      { "id": "d", "text": "Quietly let the team keep working on the old priorities a bit longer, hoping leadership changes its mind again.", "score": 1 }
+    ]
+  },
+  {
+    "id": "sjq07",
+    "category": "Communication & Feedback",
+    "scenario": "A capable employee's work has quietly declined in quality over the past month. You need to raise it. What's the most effective approach?",
+    "options": [
+      { "id": "a", "text": "Schedule a private conversation, describe the specific pattern you've observed, and ask their perspective before agreeing on next steps.", "score": 4 },
+      { "id": "b", "text": "Mention it briefly in passing so it doesn't feel like a big deal.", "score": 2 },
+      { "id": "c", "text": "Say nothing and hope performance recovers on its own.", "score": 1 },
+      { "id": "d", "text": "Raise it in the next team meeting as a general reminder about quality standards.", "score": 2 }
+    ]
+  },
+  {
+    "id": "sjq08",
+    "category": "Strategic Thinking & Vision",
+    "scenario": "Your team is consistently hitting short-term targets, but you notice the work isn't building toward any longer-term capability. What do you do?",
+    "options": [
+      { "id": "a", "text": "Carve out protected time to define a longer-term direction and connect current work to it explicitly.", "score": 4 },
+      { "id": "b", "text": "Keep prioritizing the short-term targets since they're what's currently being measured.", "score": 2 },
+      { "id": "c", "text": "Raise a general concern to your manager but continue business as usual until told otherwise.", "score": 3 },
+      { "id": "d", "text": "Assume the long-term direction is someone else's responsibility, not yours.", "score": 1 }
+    ]
+  },
+  {
+    "id": "sjq09",
+    "category": "Accountability & Integrity",
+    "scenario": "A mistake in your team's report led to a client being given incorrect figures, and the client has already noticed. What's the right first step?",
+    "options": [
+      { "id": "a", "text": "Proactively contact the client, own the error clearly, and explain the corrective steps being taken.", "score": 4 },
+      { "id": "b", "text": "Quietly correct the report and only mention it if the client asks directly.", "score": 2 },
+      { "id": "c", "text": "Wait to see if the client escalates before saying anything.", "score": 1 },
+      { "id": "d", "text": "Have the team member who made the error contact the client alone, without your involvement.", "score": 2 }
+    ]
+  },
+  {
+    "id": "sjq10",
+    "category": "Resilience & Stress Management",
+    "scenario": "You're managing three overlapping deadlines and visibly running low on bandwidth. Your team is starting to notice the strain. What's the best way to handle it?",
+    "options": [
+      { "id": "a", "text": "Openly reprioritize with your manager, delegate what you can, and protect time to recover rather than pushing through.", "score": 4 },
+      { "id": "b", "text": "Push through without adjusting anything so the team doesn't see you as unable to cope.", "score": 1 },
+      { "id": "c", "text": "Delegate everything possible immediately without checking in on whether the team has capacity to absorb it.", "score": 2 },
+      { "id": "d", "text": "Work longer hours quietly to catch up without changing priorities or asking for help.", "score": 2 }
+    ]
+  }
+]
